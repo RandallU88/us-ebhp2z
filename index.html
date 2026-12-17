@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4f5f7">
+<title>Urwin Search</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b3a55'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="draft-banner" role="note">Draft, work in progress</div>
+
+<header class="hero">
+  <div class="topbar">
+    <div class="clock" id="clock" aria-live="off"></div>
+  </div>
+
+  <h1 class="wordmark" aria-label="Urwin Search"><span class="wm-a">Urwin</span> <span class="wm-b">Search</span></h1>
+  <p class="tagline">Placeholder wordmark. Final logo and design coming from Canvas.</p>
+
+  <nav class="engines" id="engines" role="tablist" aria-label="Search engine">
+    <button type="button" role="tab" class="engine" data-engine="google">Google</button>
+    <button type="button" role="tab" class="engine" data-engine="duckduckgo">DuckDuckGo</button>
+    <button type="button" role="tab" class="engine" data-engine="brave">Brave</button>
+    <button type="button" role="tab" class="engine" data-engine="grok">Grok</button>
+  </nav>
+
+  <form class="search" id="searchForm" role="search" action="https://www.google.com/search" method="get" autocomplete="off">
+    <label class="sr-only" for="q">Search</label>
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input id="q" name="q" type="search" inputmode="search" enterkeyhint="search" placeholder="Search the web" autocapitalize="off" autocorrect="off" spellcheck="false" required>
+      <button class="search-btn" id="searchBtn" type="submit">Search</button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  </form>
+</header>
+
+<main class="portal">
+  <section class="results card" id="results" hidden aria-labelledby="resultsTitle">
+    <div class="card-head">
+      <h2 id="resultsTitle">Urwin Search results</h2>
+      <a class="text-link" id="backHome" href="./">Back to home</a>
+    </div>
+    <p class="muted" id="resultsMeta"></p>
+    <ol class="result-list" id="resultList"></ol>
+    <div class="fallback-row" id="fallbackRow"></div>
+  </section>
+
+  <div class="grid" id="portalGrid">
+    <section class="card weather" aria-labelledby="weatherTitle">
+      <div class="card-head">
+        <h2 id="weatherTitle">Massillon, Ohio</h2>
+        <span class="muted small" id="weatherUpdated"></span>
+      </div>
+      <div id="weatherBody" class="weather-body">
+        <p class="muted">Loading weather...</p>
+      </div>
+      <p class="credit small">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+    </section>
+
+    <section class="card news" aria-labelledby="newsTitle">
+      <div class="card-head">
+        <h2 id="newsTitle">Daily News Digest</h2>
+        <span class="muted small" id="newsUpdated"></span>
+      </div>
+      <div id="newsBody"><p class="muted">Loading digest...</p></div>
+    </section>
+
+    <section class="card links" aria-labelledby="linksTitle">
+      <div class="card-head"><h2 id="linksTitle">Quick Links</h2></div>
+      <ul class="tiles" id="tiles"></ul>
+    </section>
+  </div>
+</main>
+
+<footer class="foot small muted">Urwin Search, draft</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
