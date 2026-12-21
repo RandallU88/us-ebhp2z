@@ -294,7 +294,8 @@
     { name: "Weather", url: "https://forecast.weather.gov/MapClick.php?lat=40.7967&lon=-81.5215", label: "\u26c5" },
     { name: "GitHub", url: "https://github.com/", label: "GH" },
     { name: "X", url: "https://x.com/", label: "X" },
-    { name: "Grok", url: "https://grok.com/", label: "G" }
+    { name: "Grok", url: "https://grok.com/", label: "G" },
+    { name: "Urwin Industries", url: "https://www.urwinindustries.com/", label: "UI" }
   ];
   function initLinks() {
     $("tiles").innerHTML = LINKS.map(function (l) {
