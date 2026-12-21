@@ -292,11 +292,9 @@
     { name: "Maps", url: "https://maps.apple.com/", label: "\u2316" },
     { name: "Amazon", url: "https://www.amazon.com/", label: "a" },
     { name: "Weather", url: "https://forecast.weather.gov/MapClick.php?lat=40.7967&lon=-81.5215", label: "\u26c5" },
-    { name: "GitHub", url: "https://github.com/RandallU88", label: "GH" },
+    { name: "GitHub", url: "https://github.com/", label: "GH" },
     { name: "X", url: "https://x.com/", label: "X" },
-    { name: "Grok", url: "https://grok.com/", label: "G" },
-    { name: "Pantry", url: "https://randallu88.github.io/pn-gs3d4a/", label: "P" },
-    { name: "Arcade", url: "https://randallu88.github.io/zib-games/arcade/", label: "\u2605" }
+    { name: "Grok", url: "https://grok.com/", label: "G" }
   ];
   function initLinks() {
     $("tiles").innerHTML = LINKS.map(function (l) {
